@@ -1,0 +1,14 @@
+{
+  "tools": [
+    {
+      "id": "demo_tool",
+      "category": "VIDEO",
+      "name": "Alat Demo",
+      "description": "Otomatis dibuat oleh sistem Genesis.",
+      "endpoint": "/api/v1/tools/universal/execute",
+      "accepts": "*/*",
+      "delegateTo": "C++",
+      "extraInputs": []
+    }
+  ]
+}

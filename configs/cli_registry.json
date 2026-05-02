@@ -1,0 +1,9 @@
+{
+  "tools": {
+    "demo_tool": {
+      "binary": "echo",
+      "args": ["OMNI System is Online"],
+      "timeout_mins": 1
+    }
+  }
+}
